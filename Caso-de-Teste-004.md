@@ -1,4 +1,4 @@
-# Caso de teste 003 _Teste cadastro de senha de usuário diferente da senha de confirmação com sucesso				 
+# Caso de teste 004 _Teste cadastro de senha de usuário diferente da senha de confirmação com sucesso				 
 | Roteiro       | Resultado Encontrado          | 
 | ------------- |-------------|
 | Entrar na URL:https://zeitgeist-web-katernets.c9users.io/|O sistema apresenta a tela inicial Zeitgeist.
