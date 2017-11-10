@@ -1,4 +1,4 @@
-# Caso de teste 009 _Teste de usuário para visualizar jornal/rascunhos sem sucesso.	 
+# Caso de teste 019 _Teste de usuário para visualizar jornal/rascunhos sem sucesso.	 
 | Roteiro       | Resultado Encontrado          | 
 | ------------- |-------------|
 | Usuário acessa a url do o Jornal Zeitgeist<http://http://www.jornalzeitgeist.com.br/>| O sistema apresentou o acesso a pagina normalmente.
