@@ -1,4 +1,4 @@
-# Caso de teste 009 _Teste de login sem senha	 
+# Caso de teste 009 _Teste de login sem senha com sucesso. 
 | Roteiro       | Resultado Encontrado          | 
 | ------------- |-------------|
 | Usuário acessa a url do o Jornal Zeitgeist<http://http://www.jornalzeitgeist.com.br/>| O sistema apresentou o acesso a pagina normalmente.
