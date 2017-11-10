@@ -1,4 +1,4 @@
-# Caso de teste 01 _Testando o BD com caracteres além do especificado		 
+# Caso de teste 001 _Testando o BD com caracteres além do especificado		 
 | Roteiro       | Resultado Encontrado          | 
 | ------------- |-------------|
 | Entrar na URL:https://zeitgeist-web-katernets.c9users.io/|O sistema apresenta a tela inicial Zeitgeist.
