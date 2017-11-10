@@ -1,4 +1,4 @@
-# Caso de teste 018 _Teste layout navegador Internet Explorer com sucesso 
+# Caso de teste 020 _Teste layout navegador Internet Explorer com sucesso 
 | Roteiro       | Resultado Encontrado          | 
 | ------------- |-------------|
 | Acessado o menu jornal| Apresentado as edições corretamente.
