@@ -1,4 +1,4 @@
-# Caso de Teste 014 _Teste de usuário não cadastrado 
+# Caso de Teste 014 _Teste de usuário não cadastrado com sucesso.
 | Roteiro       | Resultado Encontrado sem sucesso.         | 
 | ------------- |-------------|
 | Usuário acessa a url do o Jornal Zeitgeist<http://http://www.jornalzeitgeist.com.br/>| O sistema apresentou o acesso a pagina normalmente.
