@@ -1,4 +1,4 @@
-# Caso de teste 08 _Teste de login sem nome de usuário	com sucesso. 
+# Caso de teste 008 _Teste de login sem nome de usuário	com sucesso. 
 | Roteiro       | Resultado Encontrado          | 
 | ------------- |-------------|
 | Usuário acessa a url do o Jornal Zeitgeist< https://jornalzeitgeist.com.br>| O sistema apresentou o acesso a pagina normalmente.
